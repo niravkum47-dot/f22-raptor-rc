@@ -10,9 +10,11 @@
 <meta property="og:title" content="F-22 Raptor RC Aircraft — NX4 EVO Simulator">
 <meta property="og:description" content="DIY RC F-22 Raptor delta-wing project with ESP8266 + MPU-6050 flight controller, elevon mixing, complementary filter, and interactive 3D web simulator. Real flight demonstration coming soon.">
 <meta property="og:url" content="https://niravkum47-dot.github.io/f22-raptor-rc/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://niravkum47-dot.github.io/f22-raptor-rc/assets/images/f22-top-view.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="F-22 Raptor RC Aircraft — NX4 EVO Simulator">
 <meta name="twitter:description" content="Experimental DIY RC F-22 Raptor aircraft with ESP8266 flight controller and interactive 3D simulator.">
+<meta name="twitter:image" content="https://niravkum47-dot.github.io/f22-raptor-rc/assets/images/f22-top-view.jpg">
 <link rel="icon" type="image/svg+xml" href="./favicon.svg">
 <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;500;700&family=Share+Tech+Mono&family=Exo+2:wght@200;400;700&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -157,6 +159,20 @@ h4{font-family:var(--hd);font-size:.95rem;color:var(--tx);font-weight:600;margin
 footer{background:var(--bg2);border-top:1px solid var(--brd);padding:36px 22px;text-align:center;font-family:var(--mono);font-size:11px;color:var(--t3);line-height:2;}footer span{color:var(--a);}footer a{color:var(--a);text-decoration:none;border-bottom:1px solid rgba(0,229,204,.35);}footer a:hover{color:#fff;border-bottom-color:var(--a);}
 .chip-link{text-decoration:none;cursor:pointer;}
 .ttbl-wrap{overflow-x:auto;}
+.gal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+@media(max-width:900px){.gal-grid{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:560px){.gal-grid{grid-template-columns:1fr;}}
+.gal-card{background:var(--card);border:1px solid var(--brd);border-radius:6px;overflow:hidden;cursor:pointer;transition:transform .2s,border-color .2s;display:flex;flex-direction:column;}
+.gal-card:hover{transform:translateY(-2px);border-color:var(--a);}
+.gal-card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#020810;}
+.gal-cap{padding:10px 12px;font-size:12px;color:var(--t2);line-height:1.45;}
+.gal-cap strong{display:block;font-family:var(--hd);font-size:.92rem;color:var(--a);letter-spacing:1px;margin-bottom:2px;}
+#lightbox{position:fixed;inset:0;z-index:500;background:rgba(2,6,12,.92);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;flex-direction:column;gap:10px;padding:24px;}
+#lightbox.open{display:flex;}
+#lightbox img{max-width:94vw;max-height:80vh;border:1px solid var(--brd);border-radius:6px;object-fit:contain;background:#020810;}
+#lightbox .lb-cap{font-family:var(--mono);font-size:11px;color:var(--t2);text-align:center;max-width:720px;}
+#lightbox .lb-close{position:absolute;top:16px;right:20px;background:var(--card);border:1px solid var(--brd);color:var(--tx);font-family:var(--mono);font-size:12px;padding:6px 12px;border-radius:4px;cursor:pointer;}
+#lightbox .lb-close:hover{border-color:var(--a);color:var(--a);}
 @media(max-width:640px){
   #nav{padding:0 12px;}
   .nlogo{font-size:.9rem;letter-spacing:1px;}
@@ -186,6 +202,7 @@ footer{background:var(--bg2);border-top:1px solid var(--brd);padding:36px 22px;t
     <span class="nl" onclick="ss('phys')">PHYSICS</span>
     <span class="nl" onclick="ss('maths')">MATH</span>
     <span class="nl" onclick="ss('sw')">SOFTWARE</span>
+    <span class="nl" onclick="ss('gallery')">PHOTOS</span>
   </div>
 </nav>
 
@@ -475,6 +492,41 @@ rollMoment  = rollSig  * <span class="nm">ROLL_AUTH</span>;
     </div>
   </div>
 </section>
+
+<div class="sep"></div>
+
+<section class="section" id="gallery">
+  <div class="sechdr"><span class="secnum">// 05</span><h2 class="sectitle">Real Aircraft <em>Build Photos</em></h2></div>
+  <p style="margin-bottom:20px;">Actual photographs of the DIY foam-board <strong>F-22 Raptor RC aircraft</strong> built between August 2025 and March 2026 (click any image to enlarge). <strong>Real flight demonstration: coming soon.</strong></p>
+  <div class="gal-grid">
+    <figure class="gal-card" tabindex="0" role="button" aria-label="Enlarge top view photo" onclick="openLB(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openLB(this);}">
+      <img src="./assets/images/f22-top-view.jpg" alt="Top-down view of the DIY foam-board F-22 Raptor RC aircraft showing white, green, and black tape livery and mid-mounted pusher propeller" loading="lazy">
+      <figcaption class="gal-cap"><strong>TOP VIEW</strong>Foam-board airframe with mid-fuselage pusher slot and twin rear stabilizers.</figcaption>
+    </figure>
+    <figure class="gal-card" tabindex="0" role="button" aria-label="Enlarge side profile photo" onclick="openLB(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openLB(this);}">
+      <img src="./assets/images/f22-side-view.jpg" alt="Side profile of the DIY RC F-22 Raptor showing canopy, green fuselage spine, red 3-blade propeller, and striped wing" loading="lazy">
+      <figcaption class="gal-cap"><strong>SIDE PROFILE</strong>Sculpted nose/canopy, wing stripes, and mid-mounted red 3-blade pusher prop.</figcaption>
+    </figure>
+    <figure class="gal-card" tabindex="0" role="button" aria-label="Enlarge front profile photo" onclick="openLB(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openLB(this);}">
+      <img src="./assets/images/f22-front-view.jpg" alt="Front head-on view of the DIY RC F-22 Raptor showing nose cone, canopy, intakes, and wing leading edges" loading="lazy">
+      <figcaption class="gal-cap"><strong>FRONT PROFILE</strong>Head-on view of the nose, canopy, and air-intake channels.</figcaption>
+    </figure>
+    <figure class="gal-card" tabindex="0" role="button" aria-label="Enlarge rear electronics bay photo" onclick="openLB(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openLB(this);}">
+      <img src="./assets/images/f22-electronics-bay-rear.jpg" alt="Close-up looking past the red 3-blade pusher propeller into the internal electronics bay with perfboard carrier and wiring harness" loading="lazy">
+      <figcaption class="gal-cap"><strong>REAR ELECTRONICS BAY</strong>Close-up behind the pusher motor showing the perfboard carrier and wiring harness.</figcaption>
+    </figure>
+    <figure class="gal-card" tabindex="0" role="button" aria-label="Enlarge underside bay photo" onclick="openLB(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openLB(this);}">
+      <img src="./assets/images/f22-underside-electronics-motor.jpg" alt="Underside access bay showing A2212/6T 2200KV brushless motor, blue GY-521 MPU-6050 IMU module, yellow XT60 connector, perfboard, and two blue micro servos" loading="lazy">
+      <figcaption class="gal-cap"><strong>UNDERSIDE BAY &amp; MOTOR</strong>Verified <code>A2212/6T 2200KV</code> motor, <code>GY-521</code> IMU, yellow <code>XT60</code> connector, and 2× blue micro servos.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged build photo" onclick="if(event.target===this)closeLB()">
+  <button class="lb-close" type="button" onclick="closeLB()">ESC / CLOSE ✕</button>
+  <img id="lbImg" src="" alt="">
+  <div id="lbCap" class="lb-cap"></div>
+</div>
 
 <div class="sep"></div>
 <footer>
@@ -1093,6 +1145,17 @@ function resetSim(){
   document.getElementById('slwind').value=0;document.getElementById('cvwind').textContent='0%';
   Object.keys(SIM.hist).forEach(k=>SIM.hist[k]=[]);
 }
+
+function openLB(el){
+  const img=el.querySelector('img');
+  const cap=el.querySelector('.gal-cap');
+  document.getElementById('lbImg').src=img.src;
+  document.getElementById('lbImg').alt=img.alt;
+  document.getElementById('lbCap').textContent=cap?cap.innerText.replace(/\n+/g,' — '):img.alt;
+  document.getElementById('lightbox').classList.add('open');
+}
+function closeLB(){document.getElementById('lightbox').classList.remove('open');}
+window.addEventListener('keydown',e=>{if(e.key==='Escape')closeLB();});
 
 window.addEventListener('load',()=>{initScene();drawMixer();});
 </script>

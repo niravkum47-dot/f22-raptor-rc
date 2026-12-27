@@ -102,15 +102,16 @@ More details: [docs/electronics.md](docs/electronics.md).
 
 ## Hardware Components
 
-Components confirmed in the project firmware and description (specific brand,
-weight, KV, amp, and battery ratings are not yet recorded and are marked TBD in
-[`hardware/components.md`](hardware/components.md)):
+Components confirmed from the project firmware, build photos, and description
+(unverified ratings such as battery specs, ESC amp rating, propeller size, and
+exact servo model are marked TBD in [`hardware/components.md`](hardware/components.md)):
 
-- ESP8266 development board (NodeMCU / Wemos D1 Mini form factor)
-- MPU-6050 6-axis gyroscope + accelerometer (I²C address `0x68`)
+- ESP8266 development board (NodeMCU / Wemos D1 Mini form factor) on a green solderable perfboard carrier
+- `GY-521` MPU-6050 6-axis gyroscope + accelerometer breakout (I²C address `0x68`)
 - RC transmitter & receiver (at least 5 channels: CH1, CH2, CH3, CH5)
-- 2× elevon servos (left and right)
-- Electronic Speed Controller (ESC), brushless motor, and propeller
+- 2× blue micro elevon servos (externally mounted on left & right fuselage sides with pushrods)
+- `A2212/6T 2200KV` brushless motor in mid-fuselage pusher slot with red 3-blade propeller
+- Electronic Speed Controller (ESC) and yellow `XT60` battery connector
 - Foam-board airframe cut from [`hardware/plans/DIY-F22-RC-Airplane-Technical-IND.pdf`](hardware/plans/DIY-F22-RC-Airplane-Technical-IND.pdf)
 
 ---
@@ -158,11 +159,19 @@ Full walkthrough: [docs/software.md](docs/software.md) and
 
 ## Project Media & Plans
 
+- **Photographs:** Real aircraft build photographs added to [`media/images/`](media/images/) (EXIF-stripped JPEGs) and showcased on the live website.
 - **Foam-board cutting plans (9-page tiled PDF):**
   [`hardware/plans/DIY-F22-RC-Airplane-Technical-IND.pdf`](hardware/plans/DIY-F22-RC-Airplane-Technical-IND.pdf)
-- **Photographs & videos:** Original build photos, electronics testing footage,
-  and flight demonstration video are **not yet added** to this repository. Real
-  flight demonstration is **coming soon**.
+
+| Top View | Side Profile | Front Profile |
+| :---: | :---: | :---: |
+| ![F-22 Raptor RC top view](media/images/f22-top-view.jpg) | ![F-22 Raptor RC side view](media/images/f22-side-view.jpg) | ![F-22 Raptor RC front view](media/images/f22-front-view.jpg) |
+
+| Rear Electronics Bay | Underside Bay (`A2212/6T 2200KV`, `GY-521`, `XT60`) |
+| :---: | :---: |
+| ![Rear internal electronics bay behind pusher prop](media/images/f22-electronics-bay-rear.jpg) | ![Underside electronics bay showing A2212/6T 2200KV motor, GY-521 IMU, XT60 connector, and micro servos](media/images/f22-underside-electronics-motor.jpg) |
+
+- **Videos:** Electronics testing footage and the **real flight demonstration video** are **not yet published (coming soon)**.
 - See [docs/media-credits.md](docs/media-credits.md) for asset attribution.
 
 ---
@@ -295,6 +304,13 @@ f22-raptor-rc/
 │   ├── components.md
 │   └── plans/
 │       └── DIY-F22-RC-Airplane-Technical-IND.pdf
+├── media/
+│   └── images/                              # Real RC build photos (CC BY 4.0)
+│       ├── f22-top-view.jpg
+│       ├── f22-side-view.jpg
+│       ├── f22-front-view.jpg
+│       ├── f22-electronics-bay-rear.jpg
+│       └── f22-underside-electronics-motor.jpg
 ├── software/
 │   ├── libraries.md
 │   └── esp8266/
@@ -302,7 +318,8 @@ f22-raptor-rc/
 │           └── F22_NX4_EVO.ino
 └── website/
     ├── index.html
-    └── favicon.svg
+    ├── favicon.svg
+    └── assets/images/                       # Copies served by GitHub Pages
 ```
 
 ---
@@ -316,7 +333,7 @@ This repository uses a multi-license arrangement documented in
   [CERN-OHL-S-2.0](LICENSES/CERN-OHL-S-2.0.txt)
 - **Original source code (`software/`, original HTML/CSS/JS in `website/`):**
   [MIT License](LICENSES/MIT.txt)
-- **Original documentation (`docs/`, `README.md`, community docs):**
+- **Original documentation & build photos (`docs/`, `media/images/`, `README.md`, community docs):**
   [CC BY 4.0](LICENSES/CC-BY-4.0.txt)
 - **Third-party assets & libraries (Three.js, Google Fonts, embedded STL mesh
   in `website/index.html`):** excluded — see

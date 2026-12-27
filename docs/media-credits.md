@@ -10,10 +10,21 @@
 | Custom SVG favicon | `website/favicon.svg` | Mohit (Nirav Kumar) — **MIT License** |
 | Markdown documentation | `README.md`, `docs/*.md`, `hardware/components.md`, `software/libraries.md` | Mohit (Nirav Kumar) — **CC BY 4.0** |
 
+## Real Aircraft Build Photographs
+
+| Asset | Location | Owner / License |
+| --- | --- | --- |
+| Top view of completed RC F-22 airframe | `media/images/f22-top-view.jpg` *(also in `website/assets/images/`)* | Mohit (Nirav Kumar) — **CC BY 4.0** |
+| Side profile view | `media/images/f22-side-view.jpg` *(also in `website/assets/images/`)* | Mohit (Nirav Kumar) — **CC BY 4.0** |
+| Front head-on profile view | `media/images/f22-front-view.jpg` *(also in `website/assets/images/`)* | Mohit (Nirav Kumar) — **CC BY 4.0** |
+| Rear internal electronics bay & motor mount | `media/images/f22-electronics-bay-rear.jpg` *(also in `website/assets/images/`)* | Mohit (Nirav Kumar) — **CC BY 4.0** |
+| Underside bay (`GY-521`, `A2212/6T 2200KV`, `XT60`, servos) | `media/images/f22-underside-electronics-motor.jpg` *(also in `website/assets/images/`)* | Mohit (Nirav Kumar) — **CC BY 4.0** |
+
+*(Original photos were re-encoded cleanly with EXIF metadata stripped.)*
+
 ## Assets Pending Addition
 
-- Real aircraft build photographs *(not yet uploaded)*
-- Electronics bench-testing photos / thumbnails *(not yet uploaded)*
+- Electronics bench-testing videos / thumbnails *(not yet uploaded)*
 - Real flight demonstration video *(coming soon — not yet published)*
 
 ## Third-Party / Unverified Assets

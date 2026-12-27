@@ -10,6 +10,20 @@ at:
 The PDF contains tiled cutting outlines, fold lines (dashed), bevel/cut guides
 (including a `200%` bevel callout on page 2), and component tabs.
 
+## Confirmed Physical Build Features (from Real Photos)
+
+Photographs in [`media/images/`](../media/images/) confirm:
+
+- Foam-board delta airframe with tape-covered white, green, and black livery
+  and black wing stripes.
+- Mid-fuselage pusher-propeller cutout housing an **`A2212/6T 2200KV`**
+  brushless motor and red **3-blade** propeller.
+- Two externally mounted blue micro elevon servos (left and right fuselage
+  sides) driving rear control surfaces via pushrods.
+- Hinged/taped underside fuselage access bay containing a green solderable
+  perfboard carrier, blue **`GY-521`** (`MPU-6050`) breakout, and yellow
+  **`XT60`** battery connector.
+
 ## Unrecorded Physical Specifications
 
 The following physical measurements are intentionally **not guessed** and will

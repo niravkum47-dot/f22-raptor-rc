@@ -3,6 +3,17 @@
 All notable changes to the **F-22 Raptor RC Aircraft** project are documented
 in this file.
 
+## [0.1.1] - 2026-12-27
+
+### Added
+- Added 5 real aircraft build photographs (EXIF metadata stripped) to
+  `media/images/` and `website/assets/images/` under **CC BY 4.0**.
+- Added a responsive **Real Aircraft Build Gallery** section with click-to-zoom
+  lightbox and `og:image` preview tag to `website/index.html`.
+- Embedded the build photo gallery in `README.md` and recorded verified photo
+  hardware markings (`A2212/6T 2200KV` motor, `GY-521` IMU module, red 3-blade
+  pusher prop, yellow `XT60` connector, perfboard carrier, blue micro servos).
+
 ## [0.1.0] - 2026-12-27
 
 ### Added
