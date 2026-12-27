@@ -1,0 +1,49 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Arduino / PlatformIO build outputs & caches
+build/
+.pio/
+*.hex
+*.bin
+*.elf
+*.map
+*.lst
+
+# Python / Node temporary files
+__pycache__/
+*.pyc
+node_modules/
+
+# Secrets & local environment files
+.env
+.env.*
+*.key
+*.pem
+*secrets*
+credentials*
+
+# Large raw video & temporary media exports
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.wav
+*.raw
+*.tmp
+*.bak
+*.log
+
+# Standalone STL meshes (see THIRD_PARTY_NOTICES.md before adding models)
+*.stl

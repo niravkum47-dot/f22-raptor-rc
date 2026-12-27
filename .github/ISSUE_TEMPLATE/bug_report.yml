@@ -1,0 +1,40 @@
+name: Bug report
+description: Report a firmware bug, documentation error, or web simulator issue
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue! **Never post Wi-Fi passwords, API keys, or personal information.**
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Firmware (F22_NX4_EVO.ino)
+        - Web Simulator (GitHub Pages)
+        - Hardware Plans / Wiring Docs
+        - Documentation / Licensing
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Board model / Arduino IDE & ESP8266 core version, or browser/OS for simulator issues.

@@ -1,0 +1,18 @@
+# F-22 Raptor RC Aircraft — Multi-License Overview
+
+This repository contains mixed content types (hardware plans, source code,
+documentation, and a web simulator that references third-party assets). No
+single license applies uniformly to the entire repository; instead, each
+directory is licensed according to the table below.
+
+| Path / Scope | License | Official Text |
+| --- | --- | --- |
+| `hardware/plans/` and original hardware wiring/design specifications | **CERN Open Hardware Licence Version 2 – Strongly Reciprocal (CERN-OHL-S-2.0)** | [LICENSES/CERN-OHL-S-2.0.txt](LICENSES/CERN-OHL-S-2.0.txt) · https://cern-ohl.web.cern.ch/ |
+| `software/` and original HTML/CSS/JS code in `website/` *(excluding embedded third-party STL data and CDN libraries)* | **MIT License** | [LICENSES/MIT.txt](LICENSES/MIT.txt) · https://opensource.org/license/mit |
+| `docs/`, `README.md`, and other original Markdown documentation (`CONTRIBUTING.md`, `SECURITY.md`, `CHANGELOG.md`) | **Creative Commons Attribution 4.0 International (CC BY 4.0)** | [LICENSES/CC-BY-4.0.txt](LICENSES/CC-BY-4.0.txt) · https://creativecommons.org/licenses/by/4.0/ |
+| Third-party libraries and assets (including the embedded 3D STL geometry inside `website/index.html`) | **NOT licensed by Mohit (Nirav Kumar)** — see individual notices | [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) |
+
+Copyright (c) 2025-2026 Mohit (Nirav Kumar), solely for original works created
+by the author. Existing copyright notices, third-party licenses, and trademarks
+(including "Lockheed Martin" and "F-22 Raptor") belong to their respective
+owners.

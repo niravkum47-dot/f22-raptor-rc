@@ -1,0 +1,17 @@
+name: Hardware or build question
+description: Ask a question about wiring, elevon setup, plans, or ESP8266 configuration
+labels: ["question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: Share details about your wiring, receiver, servos, or build step.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety_check
+    attributes:
+      label: Bench safety check
+      options:
+        - label: If performing powered testing, the propeller is removed.

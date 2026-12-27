@@ -1,0 +1,21 @@
+name: Feature request
+description: Suggest an enhancement to the firmware, airframe docs, or simulator
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem or goal does this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: safety
+    attributes:
+      label: Safety / bench-test considerations
+      description: If this affects flight control, failsafe, or servo output, note how it should be bench-tested with the propeller removed.
