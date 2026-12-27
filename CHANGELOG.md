@@ -3,6 +3,13 @@
 All notable changes to the **F-22 Raptor RC Aircraft** project are documented
 in this file.
 
+## [0.1.3] - 2026-12-27
+
+### Added
+- Embedded the project build video (`https://youtu.be/C3R4nI-xnSY`, privacy-enhanced
+  `youtube-nocookie.com` iframe with fallback link) in `website/index.html` and
+  linked it from `README.md`, `docs/media-credits.md`, and `docs/development-log.md`.
+
 ## [0.1.2] - 2026-12-27
 
 ### Fixed

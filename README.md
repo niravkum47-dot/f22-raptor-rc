@@ -159,6 +159,10 @@ Full walkthrough: [docs/software.md](docs/software.md) and
 
 ## Project Media & Plans
 
+- **Build video (YouTube):** [I built an RC F-22 Raptor from scratch with a custom gyro!](https://youtu.be/C3R4nI-xnSY) — by **DIY tronics** (`@Thrivepath7`).
+
+  [![Watch the F-22 Raptor RC build video on YouTube](https://i.ytimg.com/vi/C3R4nI-xnSY/hqdefault.jpg)](https://youtu.be/C3R4nI-xnSY)
+
 - **Photographs:** Real aircraft build photographs added to [`media/images/`](media/images/) (EXIF-stripped JPEGs) and showcased on the live website.
 - **Foam-board cutting plans (9-page tiled PDF):**
   [`hardware/plans/DIY-F22-RC-Airplane-Technical-IND.pdf`](hardware/plans/DIY-F22-RC-Airplane-Technical-IND.pdf)
@@ -171,7 +175,7 @@ Full walkthrough: [docs/software.md](docs/software.md) and
 | :---: | :---: |
 | ![Rear internal electronics bay behind pusher prop](media/images/f22-electronics-bay-rear.jpg) | ![Underside electronics bay showing A2212/6T 2200KV motor, GY-521 IMU, XT60 connector, and micro servos](media/images/f22-underside-electronics-motor.jpg) |
 
-- **Videos:** Electronics testing footage and the **real flight demonstration video** are **not yet published (coming soon)**.
+- **Flight demonstration video:** The **real flight demonstration** has not yet been published (**coming soon**).
 - See [docs/media-credits.md](docs/media-credits.md) for asset attribution.
 
 ---

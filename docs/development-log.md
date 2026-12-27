@@ -31,8 +31,10 @@ and photographs are not yet uploaded to this repository):
 - Published 5 real aircraft build photographs (EXIF-stripped) in `media/images/` and added a responsive Build Photos gallery (with lightbox) plus `og:image` preview to `website/index.html`.
 - Updated verified hardware specs visible in build photos (`A2212/6T 2200KV` brushless motor, red 3-blade pusher propeller, blue `GY-521` MPU-6050 module, yellow `XT60` battery connector, solderable perfboard carrier, and 2× externally mounted blue micro servos).
 
+- Linked and embedded the project build video on YouTube ([https://youtu.be/C3R4nI-xnSY](https://youtu.be/C3R4nI-xnSY) — *"I built an RC F-22 Raptor from scratch with a custom gyro!"* by **DIY tronics**).
+
 ## Upcoming
 
-- Upload electronics testing clips/thumbnails and circuit diagrams.
+- Upload circuit/wiring diagrams and remaining testing logs.
 - Record remaining unverified specs (dimensions, weight, battery, ESC amp rating, propeller diameter/pitch, servo model) in `hardware/components.md`.
 - Publish the **real flight demonstration** (coming soon).

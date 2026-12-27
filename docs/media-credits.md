@@ -22,9 +22,14 @@
 
 *(Original photos were re-encoded cleanly with EXIF metadata stripped.)*
 
+## Project Video (External Link)
+
+| Asset | URL / Source | Channel |
+| --- | --- | --- |
+| Build video — *"I built an RC F-22 Raptor from scratch with a custom gyro!"* | https://youtu.be/C3R4nI-xnSY | [DIY tronics (`@Thrivepath7`)](https://www.youtube.com/@Thrivepath7) |
+
 ## Assets Pending Addition
 
-- Electronics bench-testing videos / thumbnails *(not yet uploaded)*
 - Real flight demonstration video *(coming soon — not yet published)*
 
 ## Third-Party / Unverified Assets
