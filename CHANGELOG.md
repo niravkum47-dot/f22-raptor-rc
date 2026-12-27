@@ -3,6 +3,15 @@
 All notable changes to the **F-22 Raptor RC Aircraft** project are documented
 in this file.
 
+## [0.1.2] - 2026-12-27
+
+### Fixed
+- Placed the standard **MIT License** verbatim in root `LICENSE` so GitHub's
+  license detector recognizes `MIT` instead of `Other` / `NOASSERTION`.
+- Moved the multi-license directory breakdown to `LICENSING.md` and added
+  per-directory `LICENSE` files (`software/LICENSE`, `hardware/plans/LICENSE`,
+  `docs/LICENSE`, `media/LICENSE`).
+
 ## [0.1.1] - 2026-12-27
 
 ### Added

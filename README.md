@@ -240,7 +240,7 @@ safety risks:
 - Follow local aviation / drone / RC model regulations, maintain safe distance
   from people, property, and manned airspace, and inspect LiPo batteries safely.
 - Software and hardware designs are provided **"AS IS"** without warranty; see
-  [LICENSE](LICENSE).
+  [LICENSE](LICENSE) and [LICENSING.md](LICENSING.md).
 
 ---
 
@@ -274,7 +274,8 @@ CDNs), or visit the live GitHub Pages deployment:
 ```text
 f22-raptor-rc/
 ├── README.md
-├── LICENSE                                  # Multi-license directory guide
+├── LICENSE                                  # MIT License (original software/code)
+├── LICENSING.md                             # Multi-license directory guide
 ├── LICENSES/
 │   ├── CERN-OHL-S-2.0.txt                   # Hardware designs & plans
 │   ├── MIT.txt                              # Original software & web code
@@ -327,13 +328,15 @@ f22-raptor-rc/
 ## License Information
 
 This repository uses a multi-license arrangement documented in
-[LICENSE](LICENSE):
+[LICENSING.md](LICENSING.md) (the root [LICENSE](LICENSE) file is **MIT** for
+original software/code so GitHub recognizes it cleanly; directory-level
+`LICENSE` files govern hardware plans, docs, and photos):
 
-- **Hardware designs & plans (`hardware/plans/`):**
-  [CERN-OHL-S-2.0](LICENSES/CERN-OHL-S-2.0.txt)
 - **Original source code (`software/`, original HTML/CSS/JS in `website/`):**
   [MIT License](LICENSES/MIT.txt)
-- **Original documentation & build photos (`docs/`, `media/images/`, `README.md`, community docs):**
+- **Hardware designs & plans (`hardware/plans/`):**
+  [CERN-OHL-S-2.0](LICENSES/CERN-OHL-S-2.0.txt)
+- **Original documentation & build photos (`docs/`, `media/images/`, `website/assets/images/`, `README.md`, community docs):**
   [CC BY 4.0](LICENSES/CC-BY-4.0.txt)
 - **Third-party assets & libraries (Three.js, Google Fonts, embedded STL mesh
   in `website/index.html`):** excluded — see

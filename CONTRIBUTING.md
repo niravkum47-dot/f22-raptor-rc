@@ -35,7 +35,7 @@ procedures with the propeller **removed**.
 ## Licensing of Contributions
 
 By submitting a contribution, you agree that it is licensed under the same
-license as the directory you modify (see [LICENSE](LICENSE)):
+license as the directory you modify (see [LICENSING.md](LICENSING.md)):
 
 - `hardware/plans/` and original hardware docs: **CERN-OHL-S-2.0**
 - `software/` and original code in `website/`: **MIT License**
